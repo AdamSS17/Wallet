@@ -34,4 +34,6 @@
         }while($choix != 0 && $bool == false);
         }
         menu();
+
+        
     ?>   
